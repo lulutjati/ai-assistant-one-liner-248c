@@ -1,3 +1,5 @@
+"""Write the one-liner entry text for the make.fun judge."""
+
 import os
 
 LINE = (
